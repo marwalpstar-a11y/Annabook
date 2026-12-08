@@ -185,16 +185,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // --------------------------------------------------------------------------
   // 2. WhatsApp & Telegram Interactions
-  // Official WhatsApp: +91 9549376324 | Telegram: @Anna_Book_Official
+  // Official WhatsApp: +91 9672803339 | Telegram: @Anna_Book_Official
   // Pre-filled Message: "hello AnnaBook, i want to get my betting ID now"
   // --------------------------------------------------------------------------
   const TELEGRAM_URL = 'https://t.me/Anna_Book_Official';
   const WA_DEFAULT_MSG = 'hello AnnaBook, i want to get my betting ID now';
-  const WHATSAPP_URL = 'https://wa.me/919549376324?text=' + encodeURIComponent(WA_DEFAULT_MSG);
+  const WHATSAPP_URL = 'https://wa.me/919672803339?text=' + encodeURIComponent(WA_DEFAULT_MSG);
 
   function openWhatsApp(msg) {
     const text = msg || WA_DEFAULT_MSG;
-    const url = 'https://wa.me/919549376324?text=' + encodeURIComponent(text);
+    const url = 'https://wa.me/919672803339?text=' + encodeURIComponent(text);
     window.open(url, '_blank', 'noopener,noreferrer');
   }
 
