@@ -405,12 +405,49 @@
       transform: translateY(-2px);
     }
 
-    .filter-pill.active {
+    .filter-pill.active,
+    .trending-filter-pill.active {
       background: linear-gradient(135deg, var(--gold-primary), var(--gold-dark));
       border-color: var(--gold-light);
       color: #000000;
       font-weight: 700;
       box-shadow: 0 4px 15px rgba(245, 166, 35, 0.35);
+    }
+
+    /* Trending Blogs Discovery Section */
+    .blog-trending-section {
+      text-align: center;
+      padding: 48px 24px 40px;
+      max-width: 1080px;
+      margin: 10px auto 45px;
+      background: radial-gradient(circle at 50% 0%, rgba(245, 166, 35, 0.12) 0%, rgba(11, 16, 28, 0.94) 55%, rgba(6, 9, 16, 0.98) 100%);
+      border: 1px solid rgba(245, 166, 35, 0.28);
+      border-radius: 22px;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55);
+    }
+
+    .blog-trending-section .editorial-filter-bar {
+      margin: 25px auto 0;
+    }
+
+    .trending-filter-pill {
+      background: rgba(14, 20, 34, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: var(--text-muted);
+      padding: 9px 20px;
+      border-radius: 25px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      white-space: nowrap;
+    }
+
+    .trending-filter-pill:hover {
+      border-color: var(--gold-primary);
+      color: #fff;
+      background: rgba(245, 166, 35, 0.1);
+      transform: translateY(-2px);
     }
 
     /* ==========================================================================
@@ -1708,6 +1745,36 @@
       </article>
 
     </div>
+
+    <!-- ========================================================================
+       3B. TRENDING BLOGS DISCOVERY SECTION
+       ======================================================================== -->
+    <section class="blog-trending-section" id="trendingBlogsSection" aria-labelledby="trendingBlogsHeading">
+      <div class="editorial-badge">
+        &#128293; TRENDING BLOGS &amp; INSIGHTS 2026&ndash;2027
+      </div>
+      <h2 class="editorial-title" id="trendingBlogsHeading">
+        Explore Trending <span>Sports Blogs</span>
+      </h2>
+      <p class="editorial-lead">
+        Stay updated with the latest analysis, platform comparisons, sports technology, cricket insights, and expert guides covering Cricket ID, Exchange ID, match analysis, and online sports trends.
+      </p>
+
+      <!-- Trending Search Bar -->
+      <div class="editorial-search-wrap">
+        <i class="fa-solid fa-magnifying-glass editorial-search-icon"></i>
+        <input type="text" id="trendingBlogSearch" class="editorial-search-input" placeholder="Search trending blogs (e.g. Cricket ID, Exchange ID, Sports Guides...)">
+      </div>
+
+      <!-- Trending Category Pills -->
+      <div class="editorial-filter-bar" id="trendingFilterBar">
+        <button type="button" class="trending-filter-pill active" data-trending-category="all">All Blogs (38)</button>
+        <button type="button" class="trending-filter-pill" data-trending-category="cricket-exchange">Cricket ID &amp; Exchange</button>
+        <button type="button" class="trending-filter-pill" data-trending-category="sports-guides">Sports Guides</button>
+        <button type="button" class="trending-filter-pill" data-trending-category="match-analysis">Match Analysis</button>
+        <button type="button" class="trending-filter-pill" data-trending-category="tips-strategies">Tips &amp; Strategies</button>
+      </div>
+    </section>
 
     <!-- Conversion Banner -->
     <div class="trust-card" style="text-align:center; padding:45px 30px; border-color:var(--gold-primary); background:radial-gradient(circle at 50% 50%, rgba(245,166,35,0.14) 0%, rgba(7,10,18,0.98) 100%); margin-top:20px;">
@@ -4895,7 +4962,7 @@
       });
     }
 
-    // Category Filter Pills
+    // Category Filter Pills (Top Editorial Bar)
     const filterPills = document.querySelectorAll('.filter-pill');
     filterPills.forEach((pill) => {
       pill.addEventListener('click', () => {
@@ -4912,6 +4979,76 @@
             card.style.display = 'none';
           }
         });
+      });
+    });
+
+    // Trending Section Search & Category Filter Pills
+    const trendingSearchInput = document.getElementById('trendingBlogSearch');
+    const trendingPills = document.querySelectorAll('.trending-filter-pill');
+
+    function applyTrendingFilter(category, scrollToGrid) {
+      const cards = document.querySelectorAll('.editorial-card');
+      const topicKeywords = {
+        'cricket-exchange': ['cricket id', 'betting id', 'master id', 'user id', 'exchange', 'dashboard', 'login', 'scams', 'lagai'],
+        'sports-guides': ['guide', 'evaluate', 'laws', 'categories', 'bookmaker', 'rules', 'dls', 'statistics', 'scams', 'explained'],
+        'match-analysis': ['cricket', 'pitch', 'ipl', 'football', 'uefa', 'kabaddi', 't20', 'tennis', 'racing', 'dls', 'bowling', 'batting'],
+        'tips-strategies': ['strategy', 'strategies', 'tips', 'odds', 'cashout', 'mistakes', 'responsible', 'warning signs', 'evaluate', 'checklist']
+      };
+
+      cards.forEach((card) => {
+        const text = (
+          (card.querySelector('.card-title')?.textContent || '') + ' ' +
+          (card.querySelector('.card-description')?.textContent || '') + ' ' +
+          (card.querySelector('.card-category-pill')?.textContent || '')
+        ).toLowerCase();
+
+        if (category === 'all') {
+          card.style.display = 'flex';
+        } else {
+          const kws = topicKeywords[category] || [];
+          const matched = kws.some((kw) => text.includes(kw));
+          card.style.display = matched ? 'flex' : 'none';
+        }
+      });
+
+      if (scrollToGrid) {
+        const grid = document.getElementById('editorialBlogGrid');
+        if (grid) {
+          const topY = grid.getBoundingClientRect().top + window.pageYOffset - 95;
+          window.scrollTo({ top: Math.max(0, topY), behavior: 'smooth' });
+        }
+      }
+    }
+
+    if (trendingSearchInput) {
+      trendingSearchInput.addEventListener('input', (e) => {
+        const query = e.target.value.toLowerCase().trim();
+        if (searchInput) searchInput.value = e.target.value;
+        document.querySelectorAll('.editorial-card').forEach((card) => {
+          const title = card.querySelector('.card-title')?.textContent.toLowerCase() || '';
+          const desc = card.querySelector('.card-description')?.textContent.toLowerCase() || '';
+          const cat = card.querySelector('.card-category-pill')?.textContent.toLowerCase() || '';
+          card.style.display = (title.includes(query) || desc.includes(query) || cat.includes(query)) ? 'flex' : 'none';
+        });
+      });
+
+      trendingSearchInput.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          const grid = document.getElementById('editorialBlogGrid');
+          if (grid) {
+            const topY = grid.getBoundingClientRect().top + window.pageYOffset - 95;
+            window.scrollTo({ top: Math.max(0, topY), behavior: 'smooth' });
+          }
+        }
+      });
+    }
+
+    trendingPills.forEach((pill) => {
+      pill.addEventListener('click', () => {
+        trendingPills.forEach(p => p.classList.remove('active'));
+        pill.classList.add('active');
+        applyTrendingFilter(pill.getAttribute('data-trending-category'), true);
       });
     });
   </script>
