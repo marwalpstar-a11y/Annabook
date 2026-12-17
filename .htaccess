@@ -22,6 +22,10 @@
   # 3. Internal Rewrite: Map /blog and /blog/ to blog.html
   RewriteRule ^blog/?$ blog.html [L,QSA]
 
+  # 3b. 301 Redirect /blog/<slug>.html -> /blog/<slug> (canonical clean URLs)
+  RewriteCond %{THE_REQUEST} \s/+blog/([^.\s]+)\.html[\s\?] [NC]
+  RewriteRule ^blog/([^/]+)\.html$ /blog/$1 [R=301,L,NE]
+
   # 4. Clean URLs for other pages if accessed without extension
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
