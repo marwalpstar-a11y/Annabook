@@ -450,6 +450,133 @@
       transform: translateY(-2px);
     }
 
+    /* Featured Master Guide Spotlight Card */
+    .featured-spotlight-card {
+      background: linear-gradient(135deg, #0d1526 0%, #09101d 100%);
+      border: 1.5px solid rgba(245, 166, 35, 0.48);
+      border-radius: 18px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 44% 56%;
+      margin: 0 auto 44px;
+      box-shadow: 0 14px 38px rgba(0, 0, 0, 0.65);
+      transition: border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .featured-spotlight-card:hover {
+      border-color: var(--gold-primary);
+      box-shadow: 0 18px 44px rgba(0, 0, 0, 0.78), 0 0 24px rgba(245, 166, 35, 0.22);
+    }
+
+    .spotlight-media {
+      position: relative;
+      min-height: 330px;
+      background: #070b14;
+      overflow: hidden;
+    }
+
+    .spotlight-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.5s ease;
+    }
+
+    .featured-spotlight-card:hover .spotlight-media img {
+      transform: scale(1.03);
+    }
+
+    .spotlight-content {
+      padding: 36px 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      text-align: left;
+    }
+
+    .spotlight-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      align-self: flex-start;
+      background: linear-gradient(135deg, #ffd768, #f5a623);
+      color: #05080f;
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 6px 14px;
+      border-radius: 8px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .spotlight-title {
+      font-family: var(--font-heading);
+      font-size: clamp(1.55rem, 2.5vw, 2.1rem);
+      color: #ffffff;
+      line-height: 1.24;
+      margin: 0 0 14px;
+    }
+
+    .spotlight-desc {
+      color: #cbd5e1;
+      font-size: 0.96rem;
+      line-height: 1.66;
+      margin: 0 0 20px;
+    }
+
+    .spotlight-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
+      font-size: 0.84rem;
+      color: #94a3b8;
+      margin-bottom: 24px;
+    }
+
+    .spotlight-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .spotlight-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      align-self: flex-start;
+      background: linear-gradient(135deg, #22c55e, #16a34a);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 13px 28px;
+      border-radius: 30px;
+      text-decoration: none;
+      box-shadow: 0 8px 22px rgba(34, 197, 94, 0.35);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .spotlight-cta-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px rgba(34, 197, 94, 0.45);
+      color: #ffffff;
+    }
+
+    @media (max-width: 900px) {
+      .featured-spotlight-card {
+        grid-template-columns: 1fr;
+      }
+      .spotlight-media {
+        min-height: 220px;
+        aspect-ratio: 16 / 10;
+      }
+      .spotlight-content {
+        padding: 24px 20px;
+      }
+    }
+
     /* ==========================================================================
        3. EXACT 3-COLUMN DESKTOP GRID (2 cols on Tablet, 1 col on Mobile)
        ========================================================================== */
@@ -889,6 +1016,31 @@
     </div>
 
     <!-- ========================================================================
+       2B. FEATURED MASTER GUIDE SPOTLIGHT (ANNABOOK PILLAR FEATURE)
+       ======================================================================== -->
+    <section class="featured-spotlight-card" id="featuredMasterSpotlight" aria-labelledby="spotlightHeading">
+      <div class="spotlight-media">
+        <img src="assets/images/blog/spotlight-master-guide.webp" alt="AnnaBook cricket sports fan holding mobile sports platform app in an illuminated cricket stadium" fetchpriority="high" loading="eager" decoding="async" width="600" height="400">
+      </div>
+      <div class="spotlight-content">
+        <div class="spotlight-badge">&#128293; LATEST UPDATED 4,600+ WORD MASTER GUIDE</div>
+        <h2 class="spotlight-title" id="spotlightHeading">Online Betting ID Explained: Types of Sports IDs and How They Differ</h2>
+        <p class="spotlight-desc">
+          Compare peer-to-peer Sports Exchange IDs vs fixed-odds Sportsbook accounts across Back &amp; Lay order matching, Master and User tier hierarchies, and Demo vs verified portals. Complete breakdown of cricket session lines, exposure locking, platform transparency, and responsible India legal awareness.
+        </p>
+        <div class="spotlight-meta">
+          <span><i class="fa-regular fa-calendar" style="color:var(--gold-primary);"></i> Latest Dec 2026</span>
+          <span><i class="fa-regular fa-clock" style="color:#c084fc;"></i> 21 min read</span>
+          <span><i class="fa-solid fa-pen-nib" style="color:var(--gold-primary);"></i> AnnaBook Editorial Desk</span>
+          <span><i class="fa-solid fa-bolt" style="color:#f59e0b;"></i> 4,609 Words Verified</span>
+        </div>
+        <a href="blog/online-betting-id-explained.html" class="spotlight-cta-btn">
+          Read Latest Guide <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- ========================================================================
        3. EXACT 3-COLUMN DESKTOP BLOG GRID (38 UNIQUE BLOG POSTS - LATEST ON TOP)
        ======================================================================== -->
     <div class="blog-grid-3col" id="editorialBlogGrid">
@@ -899,7 +1051,7 @@
       <!-- Standalone Pillar Article 1 -->
       <article class="editorial-card" data-category="trading">
         <div class="card-thumb-wrap">
-          <img src="assets/images/blog/art1-01-online-betting-id-overview.webp" alt="Stylish young South Asian woman holding smartphone displaying dark-navy and gold sports analytics UI in a warm evening cafe beside a digital tablet" class="card-thumb-img" fetchpriority="high" loading="eager" decoding="async" width="400" height="225">
+          <img src="assets/images/blog/art1-01-online-betting-id-overview.webp" alt="Online Betting ID metallic gold access card beside red leather cricket ball in a floodlit stadium" class="card-thumb-img" fetchpriority="high" loading="eager" decoding="async" width="400" height="225">
           <span class="card-category-pill">Sports ID Guide</span>
           <span class="card-latest-badge"><i class="fa-solid fa-bolt"></i> Latest</span>
         </div>
@@ -922,7 +1074,7 @@
       <!-- Standalone Pillar Article 2 -->
       <article class="editorial-card" data-category="trading">
         <div class="card-thumb-wrap">
-          <img src="assets/images/blog/art2-01-master-vs-user-hierarchy.webp" alt="Confident young woman in navy blazer holding a smartphone beside an open laptop showing multi-tier exchange hierarchy panels near a city twilight window" class="card-thumb-img" loading="lazy" decoding="async" width="400" height="225">
+          <img src="assets/images/blog/art2-01-master-vs-user-hierarchy.webp" alt="Curved executive workstation overlooking city skyline displaying three-tier Master ID and User ID network hierarchy nodes" class="card-thumb-img" loading="lazy" decoding="async" width="400" height="225">
           <span class="card-category-pill">Exchange Architecture</span>
           <span class="card-latest-badge"><i class="fa-solid fa-bolt"></i> Latest</span>
         </div>
@@ -945,7 +1097,7 @@
       <!-- Standalone Pillar Article 3 -->
       <article class="editorial-card" data-category="cricket">
         <div class="card-thumb-wrap">
-          <img src="assets/images/blog/art3-01-cricket-id-vs-sports-id.webp" alt="Sporty young woman seated in floodlit cricket stadium hospitality holding her smartphone displaying a live dark-mode cricket scoreboard app" class="card-thumb-img" loading="lazy" decoding="async" width="400" height="225">
+          <img src="assets/images/blog/art3-01-cricket-id-vs-sports-id.webp" alt="Leather cricket ball, Champions football, and tennis racket with ball under bright night stadium spotlights" class="card-thumb-img" loading="lazy" decoding="async" width="400" height="225">
           <span class="card-category-pill">Beginner Sports ID Guide</span>
           <span class="card-latest-badge"><i class="fa-solid fa-bolt"></i> Latest</span>
         </div>
@@ -968,7 +1120,7 @@
       <!-- Standalone Pillar Article 4 -->
       <article class="editorial-card" data-category="trading">
         <div class="card-thumb-wrap">
-          <img src="assets/images/blog/art4-01-sports-exchange-dashboard.webp" alt="Young woman analyst tapping a horizontal smartphone showing a Back and Lay odds ladder and real-time market chart on a warm walnut desk" class="card-thumb-img" loading="lazy" decoding="async" width="400" height="225">
+          <img src="assets/images/blog/art4-01-sports-exchange-dashboard.webp" alt="Laptop and tablet trading desk showing dark-mode Back and Lay sports exchange odds columns and live chart" class="card-thumb-img" loading="lazy" decoding="async" width="400" height="225">
           <span class="card-category-pill">Platform Architecture &amp; UX</span>
           <span class="card-latest-badge"><i class="fa-solid fa-bolt"></i> Latest</span>
         </div>
@@ -991,7 +1143,7 @@
       <!-- Standalone Pillar Article 5 -->
       <article class="editorial-card" data-category="trading">
         <div class="card-thumb-wrap">
-          <img src="assets/images/blog/art5-01-online-betting-id-scams.webp" alt="Discerning young woman in a sleek co-working booth carefully inspecting a cybersecurity padlock verification shield on her smartphone" class="card-thumb-img" loading="lazy" decoding="async" width="400" height="225">
+          <img src="assets/images/blog/art5-01-online-betting-id-scams.webp" alt="Alert young woman in sleek co-working booth carefully checking a cybersecurity padlock warning shield on her smartphone" class="card-thumb-img" loading="lazy" decoding="async" width="400" height="225">
           <span class="card-category-pill">Fraud Awareness &amp; Digital Safety</span>
           <span class="card-latest-badge"><i class="fa-solid fa-bolt"></i> Latest</span>
         </div>
@@ -1014,7 +1166,7 @@
       <!-- Standalone Pillar Article 6 -->
       <article class="editorial-card" data-category="trading">
         <div class="card-thumb-wrap">
-          <img src="assets/images/blog/art6-01-sports-platform-vs-bookmaker.webp" alt="Stylish young woman in cream blazer holding a smartphone while comparing dual-column exchange order book and sportsbook tables on a tablet" class="card-thumb-img" loading="lazy" decoding="async" width="400" height="225">
+          <img src="assets/images/blog/art6-01-sports-platform-vs-bookmaker.webp" alt="Balanced gold brass scales comparing a corporate traditional bookmaker tower against a peer-to-peer exchange node sphere" class="card-thumb-img" loading="lazy" decoding="async" width="400" height="225">
           <span class="card-category-pill">Market Structure &amp; Odds Guide</span>
           <span class="card-latest-badge"><i class="fa-solid fa-bolt"></i> Latest</span>
         </div>
@@ -1037,7 +1189,7 @@
       <!-- Standalone Pillar Article 7 -->
       <article class="editorial-card" data-category="trading">
         <div class="card-thumb-wrap">
-          <img src="assets/images/blog/art7-01-login-problems-causes.webp" alt="Young woman in dark-olive coat by an illuminated glass atrium checking a dark-UI password lock and authentication screen on her smartphone" class="card-thumb-img" loading="lazy" decoding="async" width="400" height="225">
+          <img src="assets/images/blog/art7-01-login-problems-causes.webp" alt="3D frosted glass authentication padlock, parameter sliders, and diagnostics bars illustrating sports portal login checks" class="card-thumb-img" loading="lazy" decoding="async" width="400" height="225">
           <span class="card-category-pill">Platform Troubleshooting &amp; Security</span>
           <span class="card-latest-badge"><i class="fa-solid fa-bolt"></i> Latest</span>
         </div>
@@ -1060,7 +1212,7 @@
       <!-- Standalone Pillar Article 8 -->
       <article class="editorial-card" data-category="casino">
         <div class="card-thumb-wrap">
-          <img src="assets/images/blog/art8-01-cricket-football-casino-ids.webp" alt="Smiling young woman in navy and gold jacket in a modern sports lounge holding her smartphone showing cricket, football, and casino category icons" class="card-thumb-img" loading="lazy" decoding="async" width="400" height="225">
+          <img src="assets/images/blog/art8-01-cricket-football-casino-ids.webp" alt="Dark walnut table with brass cricket batter trophy, gold-foil playing cards, and European roulette wheel in warm lounge lighting" class="card-thumb-img" loading="lazy" decoding="async" width="400" height="225">
           <span class="card-category-pill">Gaming Categories Guide</span>
           <span class="card-latest-badge"><i class="fa-solid fa-bolt"></i> Latest</span>
         </div>
@@ -1083,7 +1235,7 @@
       <!-- Standalone Pillar Article 9 -->
       <article class="editorial-card" data-category="trading">
         <div class="card-thumb-wrap">
-          <img src="assets/images/blog/art9-01-evaluate-online-sports-platform.webp" alt="Poised young woman in burgundy attire at a glass desk verifying an HTTPS privacy lock icon on her smartphone before account signup" class="card-thumb-img" loading="lazy" decoding="async" width="400" height="225">
+          <img src="assets/images/blog/art9-01-evaluate-online-sports-platform.webp" alt="Brushed brass checkmark verification shield beside digital security blueprint tablet in front of a lit stadium" class="card-thumb-img" loading="lazy" decoding="async" width="400" height="225">
           <span class="card-category-pill">Platform Safety &amp; Due Diligence</span>
           <span class="card-latest-badge"><i class="fa-solid fa-bolt"></i> Latest</span>
         </div>
@@ -1106,7 +1258,7 @@
       <!-- Standalone Pillar Article 10 -->
       <article class="editorial-card" data-category="trading">
         <div class="card-thumb-wrap">
-          <img src="assets/images/blog/art10-01-online-sports-gaming-laws-india.webp" alt="Composed young Indian woman in indigo linen sitting in a sunlit study holding her smartphone showing a balanced session timer and gaming guide UI" class="card-thumb-img" loading="lazy" decoding="async" width="400" height="225">
+          <img src="assets/images/blog/art10-01-online-sports-gaming-laws-india.webp" alt="Brass legal balance scale, glowing security padlock shield, desktop clock, and law volumes on dark mahogany library desk" class="card-thumb-img" loading="lazy" decoding="async" width="400" height="225">
           <span class="card-category-pill">Legal &amp; Responsible Awareness</span>
           <span class="card-latest-badge"><i class="fa-solid fa-bolt"></i> Latest</span>
         </div>
