@@ -77,8 +77,8 @@ Options -Indexes
   ExpiresActive On
   ExpiresDefault "access plus 1 month"
 
-  # HTML documents (revalidate for fresh updates)
-  ExpiresByType text/html "access plus 1 hour"
+  # HTML documents (always revalidate so updates appear immediately)
+  ExpiresByType text/html "access plus 0 seconds"
 
   # CSS, JavaScript (1 year cache)
   ExpiresByType text/css "access plus 1 year"
@@ -111,9 +111,9 @@ Options -Indexes
     Header set Cache-Control "max-age=31536000, public, immutable"
   </FilesMatch>
 
-  # 1 Hour Revalidation for HTML
+  # Immediate Revalidation for HTML
   <FilesMatch "\.(html|htm)$">
-    Header set Cache-Control "max-age=3600, public, must-revalidate"
+    Header set Cache-Control "max-age=0, public, must-revalidate"
   </FilesMatch>
 
   # Security & Protection Headers
