@@ -2,106 +2,267 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
-  <!-- 1. Home Page / Live Exchange -->
   <url>
-    <loc>https://x1bet.ink/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://annabook.org/</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://x1bet.ink/og-image.webp</image:loc>
-      <image:title>AnnaBook Official - Premium Sports ID Provider</image:title>
-      <image:caption>Get your official verified AnnaBook ID from India's #1 trusted exchange provider</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://x1bet.ink/assets/images/hero-banner-1.webp</image:loc>
-      <image:title>AnnaBook Cricket ID Exchange</image:title>
-      <image:caption>Verified Cricket Betting ID with 24-hour service and instant withdrawal</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://x1bet.ink/assets/images/hero-banner-2.webp</image:loc>
-      <image:title>AnnaBook Football Betting ID</image:title>
-      <image:caption>Premier League, Champions League and World Cup Live Rates</image:caption>
+      <image:loc>https://annabook.org/og-image.webp</image:loc>
+      <image:title>AnnaBook Official - Sports Platform Information &amp; Cricket Guides</image:title>
+      <image:caption>Official AnnaBook portal for sports analytics, cricket insights, and digital platform guides</image:caption>
     </image:image>
   </url>
 
-  <!-- 2. Get Anna ID Page -->
   <url>
-    <loc>https://x1bet.ink/anna-id.html</loc>
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://annabook.org/anna-id.html</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://x1bet.ink/assets/images/hero-banner-1.webp</image:loc>
-      <image:title>Get Your Verified AnnaBook ID</image:title>
-      <image:caption>Fast 2-minute activation, 10% welcome bonus, minimum ₹100 deposit</image:caption>
+      <image:loc>https://annabook.org/assets/images/hero-banner-1.webp</image:loc>
+      <image:title>AnnaBook Sports ID Guide</image:title>
+      <image:caption>Overview of AnnaBook digital sports ID categories and verification information</image:caption>
     </image:image>
   </url>
 
-  <!-- 3. Our Services Page -->
   <url>
-    <loc>https://x1bet.ink/services.html</loc>
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://annabook.org/services.html</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://x1bet.ink/assets/images/hero-banner-1.webp</image:loc>
-      <image:title>AnnaBook Sports and Casino Services</image:title>
-      <image:caption>Cricket ID, Football, Live Casino, Slots and VIP Master IDs</image:caption>
+      <image:loc>https://annabook.org/assets/images/hero-banner-1.webp</image:loc>
+      <image:title>AnnaBook Sports Coverage Categories</image:title>
+      <image:caption>Cricket, football, live casino, and platform education categories</image:caption>
     </image:image>
   </url>
 
-  <!-- 4. Blog & Match Insights Page -->
   <url>
-    <loc>https://x1bet.ink/blog</loc>
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://annabook.org/blog</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://annabook.org/assets/images/blog/art16-01-uday-saharan-196-runs-vijay-hazare-2026.webp</image:loc>
+      <image:title>AnnaBook Sports &amp; Exchange Editorial Blog</image:title>
+      <image:caption>Comprehensive cricket news, rankings, exchange mechanics, and digital safety articles</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://annabook.org/about.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://annabook.org/assets/images/logo-base-clean.webp</image:loc>
+      <image:title>About AnnaBook Official</image:title>
+      <image:caption>About AnnaBook sports editorial and informational resources</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://annabook.org/contact.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://annabook.org/assets/images/logo-base-clean.webp</image:loc>
+      <image:title>Contact AnnaBook Official</image:title>
+      <image:caption>Official support channels for AnnaBook inquiries</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://annabook.org/blog/uday-saharan-196-runs-vijay-hazare-trophy-2026</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://x1bet.ink/assets/images/blog-1.webp</image:loc>
-      <image:title>Cricket Betting Tips and Predictions</image:title>
-      <image:caption>Expert strategies and match insights for cricket exchanges</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://x1bet.ink/assets/images/blog-2.webp</image:loc>
-      <image:title>IPL 2026 Season Analysis and Rates</image:title>
-      <image:caption>In-depth coverage and high odds for TATA IPL 2026</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://x1bet.ink/assets/images/blog-3.webp</image:loc>
-      <image:title>Football Trading Strategies</image:title>
-      <image:caption>Guide to European football odds and live market cashouts</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://x1bet.ink/assets/images/blog-4.webp</image:loc>
-      <image:title>Betting Account Safety and Security</image:title>
-      <image:caption>Best practices for password protection and safe payouts</image:caption>
+      <image:loc>https://annabook.org/assets/images/blog/art16-01-uday-saharan-196-runs-vijay-hazare-2026.webp</image:loc>
+      <image:title>Uday Saharan Smashes 196 Runs with 18 Sixes in Vijay Hazare Trophy 2026</image:title>
+      <image:caption>English-willow cricket bat, white List-A leather ball with golden sparks, and glowing upward cricket momentum trading chart tablet in a night stadium</image:caption>
     </image:image>
   </url>
 
-  <!-- 5. About Us Page -->
   <url>
-    <loc>https://x1bet.ink/about.html</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://annabook.org/blog/ishan-kishan-breaks-mohammad-rizwan-t20i-record-2026</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
     <image:image>
-      <image:loc>https://x1bet.ink/assets/images/logo-base-clean.webp</image:loc>
-      <image:title>About AnnaBook Official Network</image:title>
-      <image:caption>India's trusted betting network with 250+ branches</image:caption>
+      <image:loc>https://annabook.org/assets/images/blog/art15-01-ishan-kishan-t20i-record-2026.webp</image:loc>
+      <image:title>Ishan Kishan Breaks Rizwan&apos;s T20I Record in 2026 (Stats)</image:title>
+      <image:caption>English-willow cricket bat with sapphire-blue and gold grip, batting gloves, white T20I match ball, and faceted golden milestone trophy inside a night stadium</image:caption>
     </image:image>
   </url>
 
-  <!-- 6. Contact Us Page -->
   <url>
-    <loc>https://x1bet.ink/contact.html</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://annabook.org/blog/smriti-mandhana-no-1-icc-womens-odi-rankings</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
     <image:image>
-      <image:loc>https://x1bet.ink/assets/images/logo-base-clean.webp</image:loc>
-      <image:title>Contact AnnaBook Official Support</image:title>
-      <image:caption>24/7 customer service via Telegram and WhatsApp</image:caption>
+      <image:loc>https://annabook.org/assets/images/blog/art14-01-smriti-mandhana-no1-icc-odi-rankings.webp</image:loc>
+      <image:title>Smriti Mandhana Returns to No. 1 ICC ODI Rankings (2026)</image:title>
+      <image:caption>English-willow cricket bat with royal blue and gold grip beside a white ODI leather ball and brushed-gold crystal No. 1 trophy on stadium pitch turf</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://annabook.org/blog/rajasthan-royals-ownership-update-ipl-2027</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://annabook.org/assets/images/blog/art13-01-rajasthan-royals-ownership-ipl-2027.webp</image:loc>
+      <image:title>Rajasthan Royals Ownership Update: IPL 2027 Analysis</image:title>
+      <image:caption>Royal pink and gold cricket helmet, leather match ball, brushed-gold crown, and upward valuation curves tablet overlooking a night cricket stadium</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://annabook.org/blog/what-is-session-betting-in-cricket</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://annabook.org/assets/images/blog/art12-01-session-betting-cricket-explained.webp</image:loc>
+      <image:title>What Is Session Betting in Cricket? Runs &amp; Overs Guide</image:title>
+      <image:caption>Red cricket ball speeding past illuminated LED stumps beside 6, 10, 15, and 20-over digital session progress bars in a night stadium</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://annabook.org/blog/book-set-and-loss-cut-in-cricket-betting</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://annabook.org/assets/images/blog/art11-01-book-set-vs-loss-cut-cricket.webp</image:loc>
+      <image:title>Book Set vs Loss Cut in Cricket Betting: Examples (2026)</image:title>
+      <image:caption>Red leather cricket ball beside Back and Lay balance curve tablet and golden brass scales in a floodlit cricket stadium</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://annabook.org/blog/online-sports-gaming-laws-india</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://annabook.org/assets/images/blog/art10-01-online-sports-gaming-laws-india.webp</image:loc>
+      <image:title>Online Sports Gaming in India: Laws &amp; Responsible Play</image:title>
+      <image:caption>Brass legal balance scale, glowing security padlock shield, desktop clock, and law volumes on dark mahogany library desk</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://annabook.org/blog/how-to-evaluate-online-sports-platform</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://annabook.org/assets/images/blog/art9-01-evaluate-online-sports-platform.webp</image:loc>
+      <image:title>Evaluate an Online Sports Platform Safely: 2026 Checklist</image:title>
+      <image:caption>Brushed brass checkmark verification shield beside digital security blueprint tablet in front of a lit stadium</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://annabook.org/blog/cricket-football-and-casino-ids</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://annabook.org/assets/images/blog/art8-01-cricket-football-casino-ids.webp</image:loc>
+      <image:title>Cricket, Football &amp; Casino IDs: Gaming Categories Guide</image:title>
+      <image:caption>Dark walnut table with brass cricket batter trophy, gold-foil playing cards, and European roulette wheel in warm lounge lighting</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://annabook.org/blog/online-betting-id-login-problems</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://annabook.org/assets/images/blog/art7-01-login-problems-causes.webp</image:loc>
+      <image:title>Online Betting ID Login Problems &amp; Their Causes (2026)</image:title>
+      <image:caption>3D frosted glass authentication padlock, parameter sliders, and diagnostics bars illustrating sports portal login checks</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://annabook.org/blog/online-sports-platform-vs-traditional-bookmaker</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://annabook.org/assets/images/blog/art6-01-sports-platform-vs-bookmaker.webp</image:loc>
+      <image:title>Online Sports Platform vs Traditional Bookmaker (2026)</image:title>
+      <image:caption>Balanced gold brass scales comparing a corporate traditional bookmaker tower against a peer-to-peer exchange node sphere</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://annabook.org/blog/online-betting-id-scams-warning-signs</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://annabook.org/assets/images/blog/art5-01-online-betting-id-scams.webp</image:loc>
+      <image:title>Online Betting ID Scams: 7 Warning Signs to Know (2026)</image:title>
+      <image:caption>Alert young woman in sleek co-working booth carefully checking a cybersecurity padlock warning shield on her smartphone</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://annabook.org/blog/sports-exchange-dashboard-features</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://annabook.org/assets/images/blog/art4-01-sports-exchange-dashboard.webp</image:loc>
+      <image:title>What Is a Sports Exchange Dashboard? Key Features Guide</image:title>
+      <image:caption>Laptop and tablet trading desk showing dark-mode Back and Lay sports exchange odds columns and live chart</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://annabook.org/blog/online-cricket-id-vs-sports-betting-id</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://annabook.org/assets/images/blog/art3-01-cricket-id-vs-sports-id.webp</image:loc>
+      <image:title>Online Cricket ID vs Sports Betting ID: Beginner Guide</image:title>
+      <image:caption>Leather cricket ball, Champions football, and tennis racket with ball under bright night stadium spotlights</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://annabook.org/blog/master-id-vs-user-id</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://annabook.org/assets/images/blog/art2-01-master-vs-user-hierarchy.webp</image:loc>
+      <image:title>Master ID vs User ID in Sports Exchanges: Complete Guide</image:title>
+      <image:caption>Curved executive workstation overlooking city skyline displaying three-tier Master ID and User ID network hierarchy nodes</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://annabook.org/blog/online-betting-id-explained</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://annabook.org/assets/images/blog/art1-01-online-betting-id-overview.webp</image:loc>
+      <image:title>Online Betting ID Explained: Types of Sports IDs (2026)</image:title>
+      <image:caption>Online Betting ID metallic gold access card beside red leather cricket ball in a floodlit stadium</image:caption>
     </image:image>
   </url>
 

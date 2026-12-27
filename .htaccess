@@ -26,7 +26,10 @@
   RewriteCond %{THE_REQUEST} \s/+blog/([^.\s]+)\.html[\s\?] [NC]
   RewriteRule ^blog/([^/]+)\.html$ /blog/$1 [R=301,L,NE]
 
-  # 4. Clean URLs for other pages if accessed without extension
+  # 4. Block direct HTTP access to CLI utility scripts
+  RewriteRule ^scripts/ - [F,L]
+
+  # 5. Clean URLs for other pages if accessed without extension
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteCond %{REQUEST_FILENAME}.html -f
