@@ -1,12 +1,12 @@
-# Robots.txt for AnnaBook Official (https://x1bet.ink)
+# Robots.txt for AnnaBook Official (https://annabook.org)
 # Allows complete crawling and indexing for Googlebot and all search engines
 
 User-agent: *
 Allow: /
 
 # Direct Sitemap URL for Google Search Console & Web Crawlers
-Sitemap: https://x1bet.ink/sitemap.xml
+Sitemap: https://annabook.org/sitemap.xml
 
 # LLM Documentation & Context
-# https://x1bet.ink/llms.txt
-# https://x1bet.ink/llms-full.txt
+# https://annabook.org/llms.txt
+# https://annabook.org/llms-full.txt

@@ -1,7 +1,7 @@
 # AnnaBook Official - Full Documentation for LLMs
 
-> Domain: https://x1bet.ink/
-> Canonical URL: https://x1bet.ink/
+> Domain: https://annabook.org/
+> Canonical URL: https://annabook.org/
 > Brand: AnnaBook Official
 > Tagline: Premium Logo Ki Premium Pasand
 > Network: 250+ Verified Branches across India
@@ -59,7 +59,7 @@ AnnaBook provides access to major international and domestic sports exchange mar
 ## 3. Account Creation & Banking Process
 
 ### How to Get an AnnaBook ID:
-1. Contact the official helpline on WhatsApp (+91 96728 03339 / https://wa.me/919672803339), Telegram (@Anna_Book_Official), or submit the express ID form on https://x1bet.ink/anna-id.html.
+1. Contact the official helpline on WhatsApp (+91 96728 03339 / https://wa.me/919672803339), Telegram (@Anna_Book_Official), or submit the express ID form on https://annabook.org/anna-id.html.
 2. Select your preferred exchange platform and transfer the minimum deposit (starting from ₹100) via UPI (Google Pay, PhonePe, Paytm), IMPS, or NetBanking.
 3. Receive your official credentials (Username and Password) within 2 minutes.
 4. Log in, claim your 10% welcome bonus, and begin playing.
@@ -77,7 +77,7 @@ AnnaBook provides access to major international and domestic sports exchange mar
 Because AnnaBook is a recognized brand, fraudulent copycat operators may impersonate the platform.
 Official Guidelines:
 - Only transact with our verified channels: WhatsApp (+91 96728 03339) and Telegram (@Anna_Book_Official)
-- Always confirm your account details on https://x1bet.ink/
+- Always confirm your account details on https://annabook.org/
 - Never share your one-time passwords (OTP) or security pins with anyone.
 - All official communications are encrypted with 256-bit SSL security.
 
@@ -85,13 +85,13 @@ Official Guidelines:
 
 ## 5. Site Map & Core URLs
 
-- Home: https://x1bet.ink/
-- Anna ID Portal: https://x1bet.ink/anna-id.html
-- Services: https://x1bet.ink/services.html
-- Blog & Predictions: https://x1bet.ink/blog
-- About Us: https://x1bet.ink/about.html
-- Contact Us: https://x1bet.ink/contact.html
-- XML Sitemap: https://x1bet.ink/sitemap.xml
-- Robots Directive: https://x1bet.ink/robots.txt
-- LLMS Quick Reference: https://x1bet.ink/llms.txt
-- LLMS Full Reference: https://x1bet.ink/llms-full.txt
+- Home: https://annabook.org/
+- Anna ID Portal: https://annabook.org/anna-id.html
+- Services: https://annabook.org/services.html
+- Blog & Predictions: https://annabook.org/blog
+- About Us: https://annabook.org/about.html
+- Contact Us: https://annabook.org/contact.html
+- XML Sitemap: https://annabook.org/sitemap.xml
+- Robots Directive: https://annabook.org/robots.txt
+- LLMS Quick Reference: https://annabook.org/llms.txt
+- LLMS Full Reference: https://annabook.org/llms-full.txt
