@@ -40,7 +40,7 @@
 
   <url>
     <loc>https://annabook.org/blog</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -71,6 +71,18 @@
       <image:loc>https://annabook.org/assets/images/logo-base-clean.webp</image:loc>
       <image:title>Contact AnnaBook Official</image:title>
       <image:caption>Official support channels for AnnaBook inquiries</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://annabook.org/blog/india-women-vs-south-africa-women-t20i-series-update</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://annabook.org/assets/images/blog/india-women-vs-south-africa-women-t20i-series-update.webp</image:loc>
+      <image:title>India Women vs South Africa Women: T20I Series Decider Preview</image:title>
+      <image:caption>India Women vs South Africa Women T20I series visual showing an English-willow cricket bat with blue-and-gold grip, white T20I ball, green helmet, and glowing golden stumps under stadium floodlights</image:caption>
     </image:image>
   </url>
 
