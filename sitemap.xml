@@ -40,7 +40,7 @@
 
   <url>
     <loc>https://annabook.org/blog</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -71,6 +71,18 @@
       <image:loc>https://annabook.org/assets/images/logo-base-clean.webp</image:loc>
       <image:title>Contact AnnaBook Official</image:title>
       <image:caption>Official support channels for AnnaBook inquiries</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://annabook.org/blog/india-vs-zimbabwe-1st-odi-rohit-sharma-300th-odi</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://annabook.org/assets/images/blog/india-vs-zimbabwe-1st-odi-rohit-sharma-300th-odi.webp</image:loc>
+      <image:title>India vs Zimbabwe 1st ODI 2027: Rohit Sharma 300th ODI</image:title>
+      <image:caption>India vs Zimbabwe 1st ODI visual showing an English-willow cricket bat with blue-and-gold grip, white ODI ball, blue helmet, and faceted golden milestone trophy inside a floodlit twilight cricket stadium</image:caption>
     </image:image>
   </url>
 
